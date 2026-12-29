@@ -192,6 +192,7 @@ Saya memiliki kemampuan dasar dalam **MySQL**, **Microsoft Excel**, dan **Python
 serta sedang aktif mendalami **Machine Learning** untuk memperkuat kemampuan
 analisis data dan pengambilan keputusan berbasis data.
 """)
+st.markdown("🔗 **[Lihat Dashboard Streamlit 👈](https://dataminingcurahhujantangsel.streamlit.app/)**")
 
 # ===== FOTO PROFILE =====
 img_base64 = img_to_base64("assets/gue.jpeg")
