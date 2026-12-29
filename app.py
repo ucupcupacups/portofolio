@@ -194,7 +194,7 @@ analisis data dan pengambilan keputusan berbasis data.
 """)
 
 # ===== FOTO PROFILE =====
-img_base64 = img_to_base64("assets/me/gua.jpeg")
+img_base64 = img_to_base64("assets/gue.jpeg")
 st.markdown(f"""
 <div class="profile-img">
     <img src="data:image/jpeg;base64,{img_base64}">
