@@ -369,7 +369,7 @@ with c1:
 - Universitas Pamulang – IPK 3.57  
 - Sertifikat TOEFL  
 - Sertifikat BNSP Programmer  
-- Aktif seminar & webinar IT  
+
 """)
 with st.expander("📄 Lihat Sertifikat Akademik"): 
     st.image(
@@ -421,9 +421,10 @@ with st.expander("📄 Lihat Sertifikat Non-Akademik"):
 with c3:
     st.subheader("📜 Experience")
     st.markdown("""
-    - Pengabdian Kepada Masyarakat -> SMP Falatehan Kota Tangerang Selatan **2023**
     - MAPALA Archa Buana Universitas Pamulang -> Anggota Muda Divisi Gunung Hutan **2023**
     - Kerja Praktek -> SMA Bina Indonesia Gemilang Depok **2024**
+    - Admin Shopee -> Godeliva Gift Gading Serpong **2026**
+    - Tim Pengelolaan dan Manajemen Data -> PUSDATIN Kementerian Kebudayaan **2026**
 
     """)
 
